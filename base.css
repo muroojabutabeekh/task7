@@ -1,0 +1,56 @@
+ @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body{
+    margin:0 100.4px ;
+}
+.font1{
+font-family: "Montserrat", sans-serif;
+}
+.font2{
+font-family: "Roboto Slab", serif;
+font:16px
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.font-15{
+ font-size: 15.2px;
+}
+.font-40{
+    font-size: 40px;
+}
+.font-port-p{
+    font-size: 16px;
+    font-weight: 400;
+    font-style: italic;
+    color: #6c757d;
+}
+.letter-upper{
+    text-transform:uppercase;
+}
+.text-white{
+    color: white;
+}
+.text-center{
+    text-align: center;
+}
+.background-black{
+    background-color: black;
+}
+img{
+    width: 100%;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+

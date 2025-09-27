@@ -1,0 +1,61 @@
+.header{
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 12px;
+    border-top:1px solid red;
+}
+.header .logo img{
+    width: 140.43px;
+}
+.head-list ul{
+    gap: 20px;
+    padding: 0 8px;
+}
+.portfolio{
+    padding: 96px 0;
+}
+.portfolio-img{
+    gap: 10px;
+}
+.port-img{
+    width:calc((100% - 20px)/3);
+    padding: 0 12px;
+}
+.portfolio h2{
+    margin-bottom: 16px;
+}
+.portfolio-p{
+    margin-bottom: 60px;
+}
+.port-description {
+   padding: 24px;
+}
+.header i{
+    display: none;
+}
+.head-list a:hover{
+   color: rgb(251, 190, 38);
+}
+
+@media screen and (max-width:991px) {
+    .header i{
+        display: block;
+    }
+    .head-list{
+        display: none;
+    }
+    .port-img{
+        width:calc((100% - 10px)/2);
+    }
+}
+@media screen and (max-width:576px) {
+    .port-img{
+        width:100%;
+    }
+}
+@media screen and (max-width:431px) {
+ 
+    body{
+        margin: 0 !important;
+    }
+}
